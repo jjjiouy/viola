@@ -1,0 +1,19 @@
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: #0b1e39;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+  }
+  
+  .navbar img {
+    height: 48px; /* ← фиксируем логотип */
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+  
